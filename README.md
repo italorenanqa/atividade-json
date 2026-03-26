@@ -5,12 +5,6 @@ Projeto em JavaScript que transforma JSON em objetos e que exibe apenas os aluno
 
 Projeto em JavaScript que transforma um arquivo JSON em objetos e exibe os alunos com média maior ou igual a 7.
 
-🎯 Objetivo:
-
-Converter dados JSON em objetos JavaScript
-Calcular a média aritmética das notas dos alunos
-Filtrar e exibir apenas alunos com média ≥ 7
-
 🛠️ Tecnologias utilizadas:
 
 JavaScript
